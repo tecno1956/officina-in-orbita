@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Questa casa non esiste · Officina in Orbita</title>
+<meta name="description" content="Era una planimetria, adesso è una casa in cui puoi camminare: con il visore, dal computer o dal telefono.">
+<meta name="theme-color" content="#0c2a52">
+<meta property="og:title" content="Questa casa non esiste. Entra.">
+<meta property="og:description" content="Con il visore, dal computer o dal telefono.">
+<meta property="og:image" content="https://officinainorbita.it/visite/anteprima.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="../img/icona.png">
+<link rel="preload" href="../font/plexmono-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="visite.css?1">
+</head>
+<body>
+<a class="salta" href="#sera">Vai al contenuto</a>
+<header class="barra"><a class="marchio" href="../"><img src="../img/icona.png" alt="" width="34" height="34"><span>Officina in Orbita</span></a><a class="entra piccolo" href="casa/">Entra</a></header>
+
+<main>
+<section class="soglia" id="soglia">
+  <img class="strato" src="disegno.webp" alt="Un salotto disegnato a linee bianche su fondo blu, come un progetto tecnico" fetchpriority="high">
+  <div class="strato vero"><img src="vera.webp" alt="Lo stesso salotto, arredato e pieno di luce"></div>
+  <div class="ombra"></div>
+  <div class="lama" aria-hidden="true"></div>
+  <input id="linea" type="range" min="0" max="100" value="0" step="0.1" aria-label="Sposta la linea tra il disegno e la casa">
+  <div class="titolo"><h1>Questa casa<br>non esiste.</h1><p>Ma puoi camminarci dentro. Era una planimetria, l’intelligenza artificiale l’ha trasformata in stanze: adesso le porte si aprono, le luci si accendono e il divano si sposta.</p><a class="entra" href="casa/">Entra nella casa</a></div>
+</section>
+
+<section class="notte" id="sera">
+  <figure><img src="giorno.webp" alt="Il soggiorno di giorno, con il tavolo, il divano e gli alberi fuori" loading="lazy"><img class="buio" id="buio" src="sera.webp" alt="Lo stesso soggiorno di sera, con le lampade accese" loading="lazy"></figure>
+  <div class="accanto"><h2 id="ora">Qui è ancora giorno</h2><button id="interruttore" class="entra" aria-pressed="false">Fai venire sera</button></div>
+</section>
+
+<section class="prova">
+  <h2>Una volta dentro</h2>
+  <ul class="giochi">
+    <li class="largo"><img src="camino.webp" alt="Un camino acceso tra la finestra e la libreria" loading="lazy"><p><b>Accendi un camino</b> dove un attimo prima c’era un angolo vuoto.</p></li>
+    <li><img src="cucina.webp" alt="La cucina con l’isola e tre sgabelli bordeaux" loading="lazy"><p><b>Sposta tutto.</b> Prendi uno sgabello e portalo in camera: nessuno si lamenta.</p></li>
+    <li><img src="camera.webp" alt="La camera con il letto bordeaux e la luce che passa dalle tende" loading="lazy"><p><b>Apri una finestra</b> in un muro. Il muro si buca davvero, e si vede fuori.</p></li>
+    <li class="largo"><img src="due.webp" alt="Il soggiorno della seconda versione, con il divano verde" loading="lazy"><p><b>Dividi la casa in due</b> con un tasto, mentre ci sei dentro.</p></li>
+  </ul>
+</section>
+
+<section class="modi">
+  <h2>Con che cosa entri?</h2>
+  <dl>
+    <div><dt>Un visore</dt><dd>Apri questa pagina nel browser del visore, entra nella casa e premi “Entra in VR”. Punta il pavimento e sei lì.</dd></div>
+    <div><dt>Un computer</dt><dd>Trascina con il mouse per guardarti intorno, clicca il pavimento per camminare, clicca una porta per aprirla.</dd></div>
+    <div><dt>Un telefono</dt><dd>Trascina con un dito e tocca dove vuoi andare.</dd></div>
+  </dl>
+  <p class="nota">La prima volta si scarica tutta la casa, tra 20 e 35 MB: meglio con il Wi‑Fi.</p>
+  <a class="entra" href="casa/">Entra nella casa</a>
+</section>
+</main>
+
+<footer><p>È un esperimento dell’officina, fatto per vedere fin dove si arriva: non è un servizio di progettazione. Casa, immagini e programma sono creati con l’intelligenza artificiale, da un’idea di Paolo.</p><p>Nessun cookie. Se sposti qualcosa, la casa se lo ricorda solo sul tuo dispositivo.</p><p><a href="../">Torna in officina</a></p></footer>
+<script src="visite.js?1"></script>
+</body>
+</html>
